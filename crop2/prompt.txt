@@ -1,0 +1,1275 @@
+# MASTER PROMPT — BUILD A SMART ORGANIC FARMING APPLICATION
+
+You are an expert full-stack software engineer, UI/UX designer, AI application developer, and technical project architect.
+
+Build a complete, polished, functional web application called:
+
+# 🌱 Smart Organic Farming Assistant
+
+The application should help farmers make better organic farming decisions using crop recommendations, soil information, organic fertilizer recommendations, composting guidance, pest/disease assistance, weather information, crop planning, irrigation advice, and an AI farming assistant.
+
+The project must be practical, visually impressive, easy to understand, modular, and suitable for a college-level software project demonstration.
+
+Do NOT create a simple static website. Build a functional application with working features, navigation, forms, recommendation logic, responsive UI, visual content, and proper project structure.
+
+---
+
+# 1. CORE OBJECTIVE
+
+Create a centralized smart farming platform where a user can enter information about their farm and receive useful organic farming recommendations.
+
+The application should combine:
+
+- Crop recommendation
+- Soil analysis
+- Organic fertilizer recommendation
+- Compost making guidance
+- Pest identification/assistance
+- Plant disease assistance
+- Weather forecast
+- Irrigation advice
+- Crop calendar
+- Crop rotation planning
+- Companion planting
+- AI farming assistant
+- Farmer dashboard
+- Smart alerts
+- Organic farming knowledge hub
+- Visual crop/soil/pest/weather library
+
+The application should prioritize organic and sustainable farming practices.
+
+---
+
+# 2. IMPORTANT DEVELOPMENT RULE
+
+Work as an autonomous AI coding agent.
+
+Do NOT immediately start randomly creating files.
+
+First:
+
+1. Analyze the complete requirements.
+2. Decide the best technology architecture.
+3. Create a detailed implementation plan.
+4. Create the project structure.
+5. Implement the application module-by-module.
+6. Test every major feature.
+7. Fix errors.
+8. Verify navigation and UI.
+9. Verify that the project can run from a fresh installation.
+10. Create proper documentation.
+
+Do not leave placeholder buttons or fake functionality unless explicitly marked as an optional future feature.
+
+If an external API is unavailable, create a clean fallback/demo-data system so the application still works locally.
+
+---
+
+# 3. RECOMMENDED TECHNOLOGY
+
+Use a modern but understandable technology stack.
+
+Preferred stack:
+
+Frontend:
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap or Tailwind CSS
+- Chart.js where useful
+
+Backend:
+- Python
+- Flask
+
+Data:
+- JSON / CSV for static datasets
+- SQLite if persistent user/farm data is required
+
+AI/ML:
+- Use lightweight Python-based recommendation logic for the core system.
+- If an external AI API is used, make it optional through environment variables.
+- The application must still work without an external AI API.
+
+Weather:
+- Use a weather API if an API key is available.
+- Create fallback/demo weather data for local development.
+
+Do not introduce unnecessarily complicated technologies.
+
+The code should be understandable by a student who knows basic Python, Flask, HTML, CSS and JavaScript.
+
+---
+
+# 4. APPLICATION STRUCTURE
+
+Create the following major pages/modules:
+
+## Home / Landing Page
+
+Include:
+
+- Hero section
+- Short explanation of smart organic farming
+- Main call-to-action
+- Feature cards
+- Benefits of organic farming
+- Quick navigation to major tools
+- Beautiful farming imagery
+- Responsive design
+
+Main CTA:
+
+"Start Smart Farming"
+
+---
+
+# 5. FARMER DASHBOARD
+
+Create a central dashboard.
+
+Display:
+
+- Selected crop
+- Soil type
+- Soil health status
+- Current temperature
+- Weather condition
+- Rain probability
+- Humidity
+- Irrigation recommendation
+- Next fertilizer activity
+- Pest risk
+- Harvest countdown
+- Recent recommendations
+- Important alerts
+
+Example:
+
+🌾 Current Crop: Tomato
+
+🧪 Soil: Black Soil
+
+🌡️ Temperature: 27°C
+
+💧 Irrigation: Moderate
+
+🌧️ Rain Probability: 70%
+
+🐛 Pest Risk: Medium
+
+🌱 Next Fertilization: In 5 days
+
+The dashboard should be visually clean and use cards, icons, charts and status indicators.
+
+---
+
+# 6. CROP RECOMMENDATION SYSTEM
+
+Create a crop recommendation module.
+
+User inputs:
+
+- Soil type
+- Soil pH
+- Temperature
+- Rainfall
+- Water availability
+- Season
+- Farm size
+- Preferred crop category
+- Farming goal
+
+Possible soil types:
+
+- Black Soil
+- Red Soil
+- Alluvial Soil
+- Sandy Soil
+- Clay Soil
+- Laterite Soil
+- Loamy Soil
+
+The system should recommend suitable crops.
+
+Each recommendation should include:
+
+- Crop name
+- Crop image
+- Suitability score
+- Required soil
+- Temperature range
+- Water requirement
+- Growing period
+- Suitable season
+- Basic organic farming tips
+
+Use a transparent scoring system rather than pretending that the recommendation is a sophisticated ML model.
+
+Example:
+
+Soil compatibility = 30 points
+Temperature compatibility = 20 points
+Rainfall compatibility = 20 points
+Water availability = 15 points
+Season compatibility = 15 points
+
+Sort crops by total score.
+
+---
+
+# 7. SOIL HEALTH ANALYZER
+
+Create a soil analysis page.
+
+Inputs:
+
+- Soil type
+- pH
+- Nitrogen
+- Phosphorus
+- Potassium
+- Moisture
+- Organic matter
+
+Show:
+
+- Overall soil health
+- Nutrient status
+- Soil suitability
+- Problems detected
+- Recommended organic amendments
+
+Example recommendations:
+
+Low nitrogen:
+→ Compost
+→ Vermicompost
+→ Legume-based green manure
+
+Low potassium:
+→ Appropriate organic potassium sources
+
+Low organic matter:
+→ Compost
+→ Farmyard manure
+→ Mulching
+
+Include visual soil cards with images.
+
+---
+
+# 8. ORGANIC FERTILIZER RECOMMENDER
+
+Create a fertilizer recommendation system.
+
+Inputs:
+
+- Crop
+- Crop growth stage
+- Soil type
+- Soil condition
+- Farm size
+- Nutrient deficiency
+
+Recommend suitable organic inputs such as:
+
+- Compost
+- Vermicompost
+- Farmyard manure
+- Neem cake
+- Bone meal
+- Green manure
+- Biofertilizers
+- Appropriate natural nutrient sources
+
+For every recommendation show:
+
+- Fertilizer/input name
+- Purpose
+- Benefits
+- Approximate application guidance
+- When to apply
+- Application method
+- Precautions
+
+Include a calculator based on farm size.
+
+IMPORTANT:
+
+Do not present unsafe or highly specific agricultural chemical instructions as guaranteed prescriptions. Clearly distinguish educational recommendations from professional agricultural advice.
+
+---
+
+# 9. COMPOST MAKING GUIDE
+
+Create a dedicated visual composting module.
+
+Methods:
+
+1. Traditional compost
+2. Vermicompost
+3. Leaf compost
+4. Kitchen waste compost
+5. Farmyard manure
+6. Bokashi
+
+For each method show:
+
+- Required materials
+- Step-by-step procedure
+- Approximate time
+- Moisture requirements
+- Do's
+- Don'ts
+- Common mistakes
+- Finished compost appearance
+
+Use step-by-step cards with images/icons.
+
+Example:
+
+STEP 1
+Collect organic waste
+
+↓
+
+STEP 2
+Create dry/wet layers
+
+↓
+
+STEP 3
+Maintain moisture
+
+↓
+
+STEP 4
+Turn the compost
+
+↓
+
+STEP 5
+Allow decomposition
+
+↓
+
+STEP 6
+Use mature compost
+
+---
+
+# 10. PEST ASSISTANT
+
+Create a pest assistance module.
+
+Allow the user to:
+
+- Select a crop
+- Select a pest
+- Upload an image if image-upload functionality is implemented
+
+Include common pests:
+
+- Aphids
+- Whiteflies
+- Thrips
+- Caterpillars
+- Mealybugs
+- Locusts
+- Stem borers
+- Fruit flies
+- Beetles
+
+For each pest show:
+
+- Pest image
+- Identification characteristics
+- Crops affected
+- Symptoms
+- Severity
+- Organic control methods
+- Prevention methods
+
+If image AI classification is implemented, clearly state that the result is an estimate and should be verified.
+
+---
+
+# 11. PLANT DISEASE ASSISTANT
+
+Create a disease assistance module.
+
+Examples:
+
+- Early blight
+- Late blight
+- Powdery mildew
+- Leaf spot
+- Rust
+- Wilt
+- Mosaic disease
+
+Show:
+
+- Disease image
+- Symptoms
+- Possible cause
+- Affected crops
+- Organic prevention
+- Organic management
+- When to seek expert assistance
+
+---
+
+# 12. PLANT IDENTIFICATION
+
+Create a plant identification interface.
+
+User can upload/select an image.
+
+If actual ML image classification is implemented:
+
+- Predict plant
+- Show confidence
+- Display plant information
+
+Otherwise provide a structured crop/plant selection interface as fallback.
+
+Show:
+
+- Plant name
+- Growing conditions
+- Soil preference
+- Water requirement
+- Sunlight
+- Growth period
+- Common pests
+- Common diseases
+
+---
+
+# 13. WEATHER MODULE
+
+Create a weather page.
+
+Show:
+
+- Current temperature
+- Weather condition
+- Humidity
+- Wind
+- Rain probability
+- 5–7 day forecast
+- Weather icons/images
+
+Also provide farming-specific interpretation.
+
+Example:
+
+🌧️ Rain expected tomorrow
+
+Recommendation:
+"Consider postponing irrigation if soil moisture is already sufficient."
+
+High humidity:
+
+"Monitor crops for fungal disease symptoms."
+
+Extreme heat:
+
+"Consider irrigation and shade/mulching strategies where appropriate."
+
+Use an external weather API when configured.
+
+If API is unavailable, use clearly labeled demo weather data.
+
+---
+
+# 14. IRRIGATION ADVISOR
+
+Create an irrigation recommendation system.
+
+Inputs:
+
+- Crop
+- Soil type
+- Soil moisture
+- Temperature
+- Rain forecast
+- Growth stage
+
+Output:
+
+- Irrigation recommendation
+- Priority
+- Explanation
+
+Examples:
+
+"Low irrigation need"
+
+"Moderate irrigation need"
+
+"High irrigation need"
+
+"Rain expected — irrigation may be unnecessary"
+
+Do not claim exact water quantities unless the dataset supports them.
+
+---
+
+# 15. CROP CALENDAR
+
+Create a crop planning calendar.
+
+For selected crops show:
+
+- Sowing period
+- Germination
+- Vegetative stage
+- Flowering
+- Fruiting
+- Fertilization periods
+- Irrigation periods
+- Pest monitoring periods
+- Expected harvesting period
+
+Represent the information visually using a timeline/calendar.
+
+---
+
+# 16. CROP ROTATION PLANNER
+
+Create a crop rotation planner.
+
+Allow the farmer to select:
+
+- Current crop
+- Farm type
+- Soil type
+
+Generate a simple rotation plan.
+
+Example:
+
+Year 1 → Tomato
+Year 2 → Legume
+Year 3 → Root crop
+
+Explain why crop rotation can help with:
+
+- Soil fertility
+- Pest management
+- Disease management
+- Nutrient balance
+
+---
+
+# 17. COMPANION PLANTING
+
+Create a companion planting database.
+
+Show:
+
+GOOD COMBINATIONS
+
+Tomato + Basil
+Carrot + Onion
+Corn + Beans
+
+Also show combinations that may be less suitable.
+
+Each plant should have:
+
+- Image
+- Benefits
+- Compatible plants
+- Plants to avoid
+- Explanation
+
+---
+
+# 18. AI FARMING ASSISTANT
+
+Create an AI-style farming assistant interface.
+
+Example questions:
+
+"What fertilizer should I use for tomatoes?"
+
+"My plant leaves are turning yellow."
+
+"Should I water my crops today?"
+
+"What can I grow in black soil?"
+
+"How do I make vermicompost?"
+
+"What organic method can I use for aphids?"
+
+The assistant should use information from the application's knowledge base.
+
+If an external LLM API is configured, integrate it through an environment variable.
+
+Never expose API keys in frontend code.
+
+If no API key exists, implement a rule-based fallback assistant using the application's datasets.
+
+---
+
+# 19. SMART ALERT SYSTEM
+
+Create alerts based on farming conditions.
+
+Examples:
+
+🌧️ Heavy rain expected
+
+🐛 High pest risk
+
+💧 Irrigation may be required
+
+🌱 Fertilization due
+
+🌾 Harvest approaching
+
+🌡️ High temperature
+
+The dashboard should display alerts clearly.
+
+---
+
+# 20. ORGANIC FARMING KNOWLEDGE HUB
+
+Create an educational section.
+
+Categories:
+
+- Organic farming basics
+- Soil management
+- Composting
+- Organic fertilizers
+- Natural pest management
+- Crop rotation
+- Mulching
+- Water management
+- Sustainable farming
+- Weed management
+
+Use:
+
+- Cards
+- Images
+- Short explanations
+- Expandable sections
+
+Avoid huge walls of text.
+
+---
+
+# 21. VISUAL FARMING LIBRARY
+
+Create a dedicated image-based library.
+
+Include categories:
+
+## Crops
+
+Rice
+Wheat
+Maize
+Tomato
+Potato
+Onion
+Cotton
+Sugarcane
+Soybean
+Pulses
+
+## Soil
+
+Black soil
+Red soil
+Alluvial soil
+Sandy soil
+Clay soil
+Laterite soil
+Loamy soil
+
+## Pests
+
+Aphids
+Whiteflies
+Thrips
+Caterpillars
+Mealybugs
+Locusts
+Stem borers
+
+## Diseases
+
+Leaf spot
+Blight
+Rust
+Powdery mildew
+Wilt
+Mosaic
+
+## Weather
+
+Sunny
+Cloudy
+Rain
+Heavy rain
+Storm
+Fog
+Heatwave
+
+Use legally usable/public-domain/appropriately licensed images or generated illustrations.
+
+Store image references in a maintainable data structure rather than hardcoding them throughout the application.
+
+---
+
+# 22. USER EXPERIENCE
+
+The UI should feel like a modern agricultural technology platform.
+
+Design requirements:
+
+- Green/natural visual theme
+- Clean cards
+- Rounded components
+- Good typography
+- Clear icons
+- Large buttons
+- Mobile responsive
+- Desktop responsive
+- Accessible color contrast
+- Simple navigation
+- Minimal clutter
+
+Navigation should include:
+
+Home
+Dashboard
+Crop Advisor
+Soil Analyzer
+Fertilizer
+Compost
+Pest Assistant
+Disease Assistant
+Weather
+Irrigation
+Crop Calendar
+Crop Rotation
+AI Assistant
+Knowledge Hub
+
+Use a sidebar/dashboard layout on desktop and a mobile-friendly navigation system on small screens.
+
+---
+
+# 23. DATA ARCHITECTURE
+
+Do not hardcode all farming information inside Python routes.
+
+Create organized datasets such as:
+
+data/
+    crops.json
+    soil.json
+    fertilizers.json
+    pests.json
+    diseases.json
+    compost.json
+    companion_plants.json
+    crop_calendar.json
+    crop_rotation.json
+    knowledge.json
+
+Every dataset should have a consistent structure.
+
+Example crop object:
+
+{
+    "name": "Tomato",
+    "image": "...",
+    "soil_types": [],
+    "ph_min": 6.0,
+    "ph_max": 7.0,
+    "water_requirement": "Moderate",
+    "season": [],
+    "growth_days": 90,
+    "common_pests": [],
+    "common_diseases": []
+}
+
+---
+
+# 24. BACKEND STRUCTURE
+
+Keep Flask organized.
+
+Recommended structure:
+
+project/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+├── README.md
+│
+├── routes/
+│   ├── main.py
+│   ├── crop.py
+│   ├── soil.py
+│   ├── fertilizer.py
+│   ├── pest.py
+│   ├── weather.py
+│   └── assistant.py
+│
+├── services/
+│   ├── crop_recommender.py
+│   ├── soil_analyzer.py
+│   ├── fertilizer_engine.py
+│   ├── irrigation_engine.py
+│   └── weather_service.py
+│
+├── data/
+│
+├── templates/
+│
+├── static/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+└── tests/
+
+You may modify this structure if you have a better architecture, but keep it understandable.
+
+---
+
+# 25. ERROR HANDLING
+
+Implement proper handling for:
+
+- Empty forms
+- Invalid numbers
+- Invalid pH values
+- Missing API keys
+- Weather API failure
+- Missing image
+- Invalid uploaded file
+- Unknown crop
+- Unknown pest
+- No recommendations
+
+Never allow the application to crash because of normal user input.
+
+Show friendly messages.
+
+---
+
+# 26. IMAGE UPLOAD SECURITY
+
+If image uploads are implemented:
+
+- Validate file type
+- Restrict file size
+- Use safe filenames
+- Do not execute uploaded files
+- Store files safely
+- Handle missing files
+- Provide a clear error message
+
+---
+
+# 27. RESPONSIVENESS
+
+Test the application at:
+
+- Desktop
+- Tablet
+- Mobile
+
+All pages must remain usable.
+
+Do not create horizontal scrolling on normal mobile screens.
+
+---
+
+# 28. ACCESSIBILITY
+
+Include:
+
+- Proper labels
+- Alt text
+- Keyboard navigation
+- Readable font sizes
+- Accessible buttons
+- Good contrast
+- Clear error messages
+
+---
+
+# 29. RECOMMENDATION ENGINE
+
+Create reusable recommendation functions.
+
+For example:
+
+recommend_crops()
+analyze_soil()
+recommend_fertilizer()
+recommend_irrigation()
+assess_pest_risk()
+generate_crop_calendar()
+generate_rotation_plan()
+
+Do not duplicate recommendation logic across routes.
+
+---
+
+# 30. TESTING
+
+Create tests for important functionality.
+
+Test:
+
+- Crop recommendation
+- Soil analysis
+- Fertilizer recommendation
+- Irrigation recommendation
+- Invalid input
+- Empty input
+- Weather fallback
+- Dataset loading
+- Main routes
+
+Run the tests after implementation.
+
+Fix all obvious errors before considering the project complete.
+
+---
+
+# 31. PROJECT DOCUMENTATION
+
+Create:
+
+README.md
+
+Include:
+
+- Project overview
+- Features
+- Technology stack
+- Project architecture
+- Installation
+- Running locally
+- Dataset explanation
+- API configuration
+- Screenshots section
+- Testing
+- Future scope
+
+Also create:
+
+BUILD_SUMMARY.md
+
+Include:
+
+- Features implemented
+- Architecture
+- Important files
+- Recommendation algorithms
+- APIs used
+- Known limitations
+- How to extend the project
+
+Also create:
+
+COMPLETION_CHECKLIST.md
+
+Include a checklist for:
+
+- UI
+- Backend
+- Database/data
+- Recommendation engine
+- Weather
+- AI assistant
+- Testing
+- Documentation
+- Responsiveness
+
+---
+
+# 32. ENVIRONMENT CONFIGURATION
+
+Use:
+
+.env
+
+for secrets.
+
+Example:
+
+WEATHER_API_KEY=
+AI_API_KEY=
+
+Provide:
+
+.env.example
+
+Never commit real API keys.
+
+Never place secret keys inside HTML, JavaScript, CSS, or Git-tracked source files.
+
+---
+
+# 33. PERFORMANCE
+
+Keep the application lightweight.
+
+Avoid unnecessary libraries.
+
+Cache static datasets where appropriate.
+
+Do not make unnecessary API calls.
+
+Optimize images.
+
+Keep frontend JavaScript modular.
+
+---
+
+# 34. FUTURE-SCOPE READY ARCHITECTURE
+
+Structure the code so these can be added later:
+
+- Machine learning crop recommendation
+- Real leaf disease detection model
+- Real pest image classification
+- IoT soil sensors
+- Live soil moisture monitoring
+- Fertilizer price comparison
+- Farm marketplace
+- Farmer community
+- Multilingual voice assistant
+- Voice input/output
+- Satellite/remote sensing integration
+- Crop yield prediction
+
+Do NOT implement these just for the sake of complexity unless they are stable and useful.
+
+---
+
+# 35. IMPORTANT UI DETAIL
+
+Every major feature should have:
+
+1. Input section
+2. Analyze/Recommend button
+3. Result section
+4. Explanation
+5. Visual information
+6. Related recommendations
+7. Reset/try again option
+
+Avoid pages that only display text.
+
+---
+
+# 36. DEMO DATA
+
+The project must work immediately after installation.
+
+Create realistic sample data.
+
+The application should be demonstrable without requiring:
+
+- Paid APIs
+- Internet connection for core recommendation features
+- External database
+- External AI service
+
+External services should enhance the application but never completely break the core application.
+
+---
+
+# 37. FINAL QUALITY REQUIREMENT
+
+Before declaring the project complete, perform a complete walkthrough as if you are a user.
+
+Test:
+
+1. Open home page
+2. Navigate to dashboard
+3. Try crop recommendation
+4. Try soil analyzer
+5. Try fertilizer recommendation
+6. Open compost guide
+7. Try pest assistant
+8. Try disease assistant
+9. Open weather
+10. Try irrigation advisor
+11. Open crop calendar
+12. Try crop rotation
+13. Open companion planting
+14. Test AI assistant
+15. Check knowledge hub
+16. Test mobile layout
+17. Test invalid inputs
+18. Verify all navigation links
+19. Run automated tests
+20. Verify application starts successfully
+
+Fix any bugs discovered.
+
+---
+
+# 38. DO NOT DO THESE THINGS
+
+Do NOT:
+
+- Create fake AI claims
+- Pretend rule-based logic is machine learning
+- Hardcode API keys
+- Leave broken buttons
+- Create pages that don't connect to the backend
+- Use placeholder text such as "Lorem ipsum"
+- Create excessive unnecessary complexity
+- Add unnecessary authentication
+- Add a database unless it provides actual value
+- Make the UI unnecessarily complicated
+- Copy copyrighted images/data without permission
+- Give dangerous agricultural instructions as guaranteed professional advice
+
+---
+
+# 39. DEVELOPMENT PHASES
+
+Work in these phases.
+
+## PHASE 1 — Architecture
+
+Analyze requirements and create:
+
+- Architecture
+- Folder structure
+- Data model
+- Feature dependency map
+- Implementation plan
+
+Then implement the base application.
+
+## PHASE 2 — Core Farming Features
+
+Implement:
+
+- Crop recommendation
+- Soil analyzer
+- Fertilizer recommender
+- Compost guide
+
+## PHASE 3 — Plant Protection
+
+Implement:
+
+- Pest assistant
+- Disease assistant
+- Plant identification interface
+
+## PHASE 4 — Weather & Planning
+
+Implement:
+
+- Weather
+- Irrigation
+- Crop calendar
+- Crop rotation
+- Companion planting
+
+## PHASE 5 — Intelligence
+
+Implement:
+
+- Farmer dashboard
+- Smart alerts
+- AI farming assistant
+
+## PHASE 6 — Visual Polish
+
+Improve:
+
+- UI
+- Images
+- Animations
+- Responsive design
+- Accessibility
+- Navigation
+
+## PHASE 7 — Testing
+
+Run:
+
+- Unit tests
+- Route tests
+- Input validation
+- Manual UI testing
+
+Fix problems.
+
+## PHASE 8 — Documentation
+
+Create:
+
+- README.md
+- BUILD_SUMMARY.md
+- COMPLETION_CHECKLIST.md
+
+---
+
+# 40. AI AGENT WORKING STYLE
+
+Do not ask me unnecessary questions when a reasonable engineering decision can be made.
+
+Make sensible decisions yourself.
+
+If a requirement is ambiguous, choose the simplest robust implementation and document the decision.
+
+After completing each major phase, verify the code before moving to the next phase.
+
+Do not generate enormous unnecessary files.
+
+Keep functions modular.
+
+Keep code readable.
+
+Prefer maintainability over cleverness.
+
+---
+
+# 41. FINAL DELIVERABLE
+
+At the end, provide:
+
+1. Complete working project
+2. Clean folder structure
+3. All source code
+4. Datasets
+5. Images/assets or image references
+6. requirements.txt
+7. .env.example
+8. README.md
+9. BUILD_SUMMARY.md
+10. COMPLETION_CHECKLIST.md
+11. Tests
+12. Instructions to run the project
+
+The final application should look like a polished **Smart Organic Farming Assistant**, not a basic CRUD/demo website.
+
+Start by analyzing the requirements and designing the architecture. Then proceed through the implementation phases systematically.

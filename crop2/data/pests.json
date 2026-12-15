@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Aphids",
+    "image": "https://images.unsplash.com/photo-1556009729-61a7d7d6d61d?auto=format&fit=crop&w=900&q=80",
+    "crops": ["Tomato", "Cotton", "Potato"],
+    "characteristics": "Soft-bodied sap-sucking insects often seen on tender shoots and underside of leaves.",
+    "symptoms": ["Leaf curling", "Sticky honeydew", "Stunted growth"],
+    "severity": "Medium",
+    "organic_controls": ["Neem spray", "Release beneficial insects", "Wash infested shoots"],
+    "prevention": ["Remove weeds", "Monitor early", "Maintain plant vigor"]
+  },
+  {
+    "name": "Whiteflies",
+    "image": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80",
+    "crops": ["Tomato", "Cotton", "Soybean"],
+    "characteristics": "Tiny white-winged insects that rise in clouds when disturbed.",
+    "symptoms": ["Yellowing leaves", "Honeydew", "Weaker growth"],
+    "severity": "High",
+    "organic_controls": ["Yellow sticky traps", "Neem oil", "Biological control"],
+    "prevention": ["Inspect regularly", "Remove infested leaves", "Maintain field hygiene"]
+  },
+  {
+    "name": "Thrips",
+    "image": "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=900&q=80",
+    "crops": ["Onion", "Cotton", "Tomato"],
+    "characteristics": "Tiny slender insects that scar plant tissue and distort new growth.",
+    "symptoms": ["Silvering of leaves", "Scarred petals", "Reduced fruit set"],
+    "severity": "Medium",
+    "organic_controls": ["Neem-based spray", "Sanitation", "Reflective mulch"],
+    "prevention": ["Avoid dense overcrowding", "Monitor flowering stages"]
+  },
+  {
+    "name": "Caterpillars",
+    "image": "https://images.unsplash.com/photo-1529745904961-2afab2df8c8d?auto=format&fit=crop&w=900&q=80",
+    "crops": ["Tomato", "Maize", "Pulses"],
+    "characteristics": "Larval stage of moths that chew leaves and fruits.",
+    "symptoms": ["Leaf holes", "Defoliation", "Damaged fruit"],
+    "severity": "High",
+    "organic_controls": ["Handpicking", "Bt-based biocontrol", "Trap crops"],
+    "prevention": ["Regular scouting", "Remove alternate hosts", "Use pheromone traps"]
+  }
+]

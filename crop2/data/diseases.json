@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Early blight",
+    "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80",
+    "crops": ["Tomato", "Potato"],
+    "symptoms": ["Dark concentric lesions on leaves", "Yellowing around lesions", "Premature leaf drop"],
+    "cause": "Fungal infection favored by warm, humid weather and leaf wetness.",
+    "organic_prevention": ["Crop rotation", "Mulch to reduce splash", "Remove infected debris"],
+    "organic_management": ["Neem sprays", "Organic copper alternatives", "Improve air movement"],
+    "expert_advice": "Seek plant health guidance when lesions rapidly spread or infection reaches lower leaves."
+  },
+  {
+    "name": "Late blight",
+    "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=80",
+    "crops": ["Tomato", "Potato"],
+    "symptoms": ["Water-soaked lesions", "Rapid plant collapse", "Fungal growth under cool wet conditions"],
+    "cause": "Moist, cool conditions with disease pressure from nearby infected crops.",
+    "organic_prevention": ["Avoid overcrowding", "Rotate crops", "Remove volunteers"],
+    "organic_management": ["Copper-based organic sprays", "Prune infected sections", "Spacing and airflow"],
+    "expert_advice": "If widespread outbreak occurs, consult a local extension service or plant pathologist."
+  },
+  {
+    "name": "Powdery mildew",
+    "image": "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=900&q=80",
+    "crops": ["Soybean", "Pumpkin", "Cucumber"],
+    "symptoms": ["White powder coating leaves", "Leaf distortion", "Lowered vigor"],
+    "cause": "High humidity with dry daytime conditions and dense canopy.",
+    "organic_prevention": ["Improve air circulation", "Avoid excess nitrogen", "Space plants"],
+    "organic_management": ["Milk sprays", "Neem solutions", "Remove badly infected leaves"],
+    "expert_advice": "It is important to distinguish powdery mildew from nutrient stress or sunburn."
+  },
+  {
+    "name": "Mosaic disease",
+    "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80",
+    "crops": ["Tomato", "Cucumber", "Maize"],
+    "symptoms": ["Mottled yellow-green leaf patterns", "Stunted growth", "Leaf distortion"],
+    "cause": "Viruses spread by insect vectors and infected planting materials.",
+    "organic_prevention": ["Use clean seed", "Vector control practices", "Remove infected plants"],
+    "organic_management": ["Control insect vectors", "Sanitation", "Healthy seedling management"],
+    "expert_advice": "No organic cure fully reverses mosaic disease; prevention and removal are key."
+  }
+]

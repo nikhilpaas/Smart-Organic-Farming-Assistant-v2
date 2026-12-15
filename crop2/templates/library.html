@@ -1,0 +1,43 @@
+{% extends 'layout.html' %}
+{% block title %}Farming Library{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Visual Farming Library</h1>
+  <p>Reference images and crop categories</p>
+</div>
+
+<div class="library-sections">
+  <div class="panel-box">
+    <h3>Crops</h3>
+    <div class="library-scroll">
+      {% for crop in crops %}
+      <div class="mini-card"><img src="{{ crop.image }}" alt="{{ crop.name }}"><span>{{ crop.name }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="panel-box">
+    <h3>Soils</h3>
+    <div class="library-scroll">
+      {% for soil in soils %}
+      <div class="mini-card"><img src="{{ soil.image }}" alt="{{ soil.name }}"><span>{{ soil.name }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="panel-box">
+    <h3>Pests</h3>
+    <div class="library-scroll">
+      {% for pest in pests %}
+      <div class="mini-card"><img src="{{ pest.image }}" alt="{{ pest.name }}"><span>{{ pest.name }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="panel-box">
+    <h3>Diseases</h3>
+    <div class="library-scroll">
+      {% for disease in diseases %}
+      <div class="mini-card"><img src="{{ disease.image }}" alt="{{ disease.name }}"><span>{{ disease.name }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

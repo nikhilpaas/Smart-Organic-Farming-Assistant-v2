@@ -1,0 +1,22 @@
+{% extends 'layout.html' %}
+{% block title %}Crop Rotation Planner{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Crop Rotation Planner</h1>
+  <p>Simple rotation recommendations for soil health and productivity</p>
+</div>
+
+<div class="panel-box">
+  <h3>Recommended rotation for {{ rotation.current_crop }}</h3>
+  <div class="rotation-flow">
+    {% for crop in rotation.rotation %}
+    <div class="rotation-item">{{ crop }}</div>
+    {% endfor %}
+  </div>
+  <ul>
+    {% for benefit in rotation.why_it_helps %}
+    <li>{{ benefit }}</li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock %}

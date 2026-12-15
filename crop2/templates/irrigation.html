@@ -1,0 +1,37 @@
+{% extends 'layout.html' %}
+{% block title %}Irrigation Advisor{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Irrigation Advisor</h1>
+  <p>Guidance based on crop, soil, temperature, and rainfall risk</p>
+</div>
+
+<div class="row g-4">
+  <div class="col-lg-4">
+    <div class="panel-box">
+      <h3>Field Conditions</h3>
+      <form method="POST">
+        <div class="form-group"><label>Crop</label><select name="crop" class="form-control">{% for crop in crops %}<option>{{ crop.name }}</option>{% endfor %}</select></div>
+        <div class="form-group"><label>Soil type</label><select name="soil_type" class="form-control"><option>Loamy Soil</option><option>Black Soil</option><option>Red Soil</option><option>Sandy Soil</option><option>Clay Soil</option></select></div>
+        <div class="form-group"><label>Soil moisture (%)</label><input type="number" name="moisture" value="45" class="form-control"></div>
+        <div class="form-group"><label>Temperature (°C)</label><input type="number" name="temperature" value="30" class="form-control"></div>
+        <div class="form-group"><label>Rain forecast (%)</label><input type="number" name="rain_forecast" value="20" class="form-control"></div>
+        <div class="form-group"><label>Growth stage</label><input type="text" name="growth_stage" value="Vegetative" class="form-control"></div>
+        <button type="submit" class="btn btn-primary w-100">Get Irrigation Advice</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="col-lg-8">
+    <div class="panel-box">
+      {% if advice %}
+      <h3>{{ advice.recommendation }}</h3>
+      <p><strong>Priority:</strong> {{ advice.priority }}</p>
+      <p>{{ advice.explanation }}</p>
+      {% else %}
+      <p>Submit field data to receive irrigation guidance.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,77 @@
+{% extends 'layout.html' %}
+{% block title %}Soil Analyzer{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Soil Health Analyzer</h1>
+  <p>Evaluate fertility and nutrient balance</p>
+</div>
+
+<div class="row g-4">
+  <div class="col-lg-4">
+    <div class="panel-box">
+      <h3>Soil Test Inputs</h3>
+      <form method="POST">
+        <div class="form-group">
+          <label>Soil type</label>
+          <select name="soil_type" class="form-control">
+            {% for soil in ['Black Soil','Red Soil','Alluvial Soil','Sandy Soil','Clay Soil','Laterite Soil','Loamy Soil'] %}
+            <option>{{ soil }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="form-group"><label>pH</label><input type="number" step="0.1" name="ph" value="6.5" class="form-control"></div>
+        <div class="form-group"><label>Nitrogen</label><input type="number" name="nitrogen" value="35" class="form-control"></div>
+        <div class="form-group"><label>Phosphorus</label><input type="number" name="phosphorus" value="28" class="form-control"></div>
+        <div class="form-group"><label>Potassium</label><input type="number" name="potassium" value="30" class="form-control"></div>
+        <div class="form-group"><label>Moisture (%)</label><input type="number" name="moisture" value="45" class="form-control"></div>
+        <div class="form-group"><label>Organic matter (%)</label><input type="number" name="organic_matter" value="30" class="form-control"></div>
+        <button type="submit" class="btn btn-primary w-100">Analyze Soil</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="col-lg-8">
+    <div class="panel-box">
+      <h3>Analysis Summary</h3>
+      {% if result %}
+      <div class="soil-summary">
+        <div class="summary-box">
+          <h4>{{ result.soil_health }}</h4>
+          <span>Overall soil health</span>
+        </div>
+        <div class="summary-box">
+          <h4>{{ result.suitability }}</h4>
+          <span>Suitability</span>
+        </div>
+      </div>
+      <div class="status-list">
+        {% for key, value in result.nutrient_status.items() %}
+        <div class="status-item">
+          <strong>{{ key }}</strong>
+          <span>{{ value }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="recommendation-box">
+        <h4>Problems detected</h4>
+        <ul>
+          {% for issue in result.issues %}
+          <li>{{ issue }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="recommendation-box">
+        <h4>Recommended organic amendments</h4>
+        <ul>
+          {% for item in result.amendments %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% else %}
+      <p>Submit a soil test to view health recommendations.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

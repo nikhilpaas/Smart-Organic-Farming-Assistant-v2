@@ -1,0 +1,75 @@
+{% extends 'layout.html' %}
+{% block title %}Smart Organic Farming Assistant{% endblock %}
+{% block content %}
+<section class="hero-section">
+  <div class="hero-content">
+    <span class="badge">Organic farming intelligence</span>
+    <h1>Smart Organic Farming Assistant</h1>
+    <p>Plan healthier crops, improve soil, reduce pest stress, and make sustainable farming decisions with practical organic guidance.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ url_for('crop_advisor') }}">Start Smart Farming</a>
+      <a class="btn btn-outline" href="{{ url_for('dashboard') }}">View Dashboard</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>12+</strong><span>Modules</span></div>
+      <div><strong>90%</strong><span>Organic focus</span></div>
+      <div><strong>24/7</strong><span>Farming support</span></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <img src="https://images.unsplash.com/photo-1464226184884-fa52ac9a1d13?auto=format&fit=crop&w=1200&q=80" alt="Farm field" />
+  </div>
+</section>
+
+<section class="feature-grid">
+  {% for crop in crops %}
+  <div class="feature-card">
+    <img src="{{ crop.image }}" alt="{{ crop.name }}" />
+    <h4>{{ crop.name }}</h4>
+    <p>{{ crop.tips }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section-block">
+  <div class="section-title">
+    <h2>Why organic farming matters</h2>
+  </div>
+  <div class="benefits-grid">
+    <div class="benefit-card">
+      <span>🌿</span>
+      <h4>Healthier Soil</h4>
+      <p>Organic matter and compost improve structure, biodiversity, and moisture balance.</p>
+    </div>
+    <div class="benefit-card">
+      <span>💧</span>
+      <h4>Water Efficiency</h4>
+      <p>Mulching, crop planning, and soil assessment help reduce excess irrigation needs.</p>
+    </div>
+    <div class="benefit-card">
+      <span>🐞</span>
+      <h4>Natural Pest Control</h4>
+      <p>Monitoring and biological controls reduce dependency on harsh chemical inputs.</p>
+    </div>
+    <div class="benefit-card">
+      <span>📈</span>
+      <h4>Long-Term Yield</h4>
+      <p>Balanced crop planning creates resilient fields over multiple seasons.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-block">
+  <div class="section-title">
+    <h2>Smart alerts</h2>
+  </div>
+  <div class="alerts">
+    {% for alert in alerts %}
+    <div class="alert-item {{ alert.level }}">
+      <strong>{{ alert.type }}</strong>
+      <span>{{ alert.message }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

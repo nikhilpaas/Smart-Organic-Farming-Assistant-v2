@@ -1,0 +1,27 @@
+{% extends 'layout.html' %}
+{% block title %}Crop Calendar{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Crop Calendar</h1>
+  <p>Seasonal planning timeline for important crop stages</p>
+</div>
+
+<div class="calendar-list">
+  {% for crop in calendar %}
+  <div class="panel-box">
+    <h3>{{ crop.crop }}</h3>
+    <div class="calendar-grid">
+      <div><strong>Sowing:</strong> {{ crop.sowing }}</div>
+      <div><strong>Germination:</strong> {{ crop.germination }}</div>
+      <div><strong>Vegetative:</strong> {{ crop.vegetative }}</div>
+      <div><strong>Flowering:</strong> {{ crop.flowering }}</div>
+      <div><strong>Fruiting:</strong> {{ crop.fruiting }}</div>
+      <div><strong>Harvest:</strong> {{ crop.harvest }}</div>
+    </div>
+    <div class="small-meta"><strong>Fertilization:</strong> {{ crop.fertilization | join(' • ') }}</div>
+    <div class="small-meta"><strong>Irrigation:</strong> {{ crop.irrigation | join(' • ') }}</div>
+    <div class="small-meta"><strong>Pest monitoring:</strong> {{ crop.pest_monitoring | join(' • ') }}</div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

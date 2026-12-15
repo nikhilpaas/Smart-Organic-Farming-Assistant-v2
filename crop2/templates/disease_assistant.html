@@ -1,0 +1,37 @@
+{% extends 'layout.html' %}
+{% block title %}Disease Assistant{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Plant Disease Assistant</h1>
+  <p>Recognize common crop diseases and organic management steps</p>
+</div>
+
+<div class="disease-grid">
+  {% for disease in diseases %}
+  <div class="panel-box">
+    <h3>{{ disease.name }}</h3>
+    <img src="{{ disease.image }}" alt="{{ disease.name }}" class="disease-image">
+    <p><strong>Affected crops:</strong> {{ disease.crops | join(', ') }}</p>
+    <p><strong>Symptoms:</strong> {{ disease.symptoms | join(', ') }}</p>
+    <p><strong>Possible cause:</strong> {{ disease.cause }}</p>
+    <div class="recommendation-box">
+      <h4>Organic prevention</h4>
+      <ul>
+        {% for item in disease.organic_prevention %}
+        <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="recommendation-box">
+      <h4>Organic management</h4>
+      <ul>
+        {% for item in disease.organic_management %}
+        <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <p><strong>When to seek expert help:</strong> {{ disease.expert_advice }}</p>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

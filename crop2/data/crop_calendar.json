@@ -1,0 +1,38 @@
+[
+  {
+    "crop": "Tomato",
+    "sowing": "January-February",
+    "germination": "5-10 days",
+    "vegetative": "2-3 weeks after transplanting",
+    "flowering": "30-45 days",
+    "fruiting": "45-70 days",
+    "fertilization": ["Pre-plant compost", "Side dressing during flowering"],
+    "irrigation": ["Early morning watering", "Moderate scheduling during fruiting"],
+    "pest_monitoring": ["Weekly check while flowering", "Scouting during warm weather"],
+    "harvest": "70-90 days"
+  },
+  {
+    "crop": "Rice",
+    "sowing": "June-July",
+    "germination": "3-7 days",
+    "vegetative": "15-30 days after transplant",
+    "flowering": "60-80 days",
+    "fruiting": "80-100 days",
+    "fertilization": ["Basal compost", "Top dressing during tillering"],
+    "irrigation": ["Standing water early", "Controlled irrigation later"],
+    "pest_monitoring": ["Weekly scouting", "Check before flowering"],
+    "harvest": "110-140 days"
+  },
+  {
+    "crop": "Wheat",
+    "sowing": "November-December",
+    "germination": "5-10 days",
+    "vegetative": "20-35 days",
+    "flowering": "60-75 days",
+    "fruiting": "75-100 days",
+    "fertilization": ["Compost before sowing", "Top dressing in early tillering"],
+    "irrigation": ["Critical at crown root initiation", "Moisture management during grain fill"],
+    "pest_monitoring": ["Check during tillering", "Frequent before heading"],
+    "harvest": "100-130 days"
+  }
+]

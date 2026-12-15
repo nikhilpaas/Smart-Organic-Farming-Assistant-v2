@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Black Soil",
+    "image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+    "description": "Highly fertile and moisture-retentive soils common in central plains.",
+    "fertility": "High",
+    "drainage": "Moderate",
+    "organic_matter": "Good",
+    "best_for": ["Cotton", "Wheat", "Soybean"],
+    "tips": "Add compost and mulch to maintain structure and reduce crusting."
+  },
+  {
+    "name": "Red Soil",
+    "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=80",
+    "description": "Warm, well-drained soils that often need organic matter additions.",
+    "fertility": "Medium",
+    "drainage": "Good",
+    "organic_matter": "Needs improvement",
+    "best_for": ["Maize", "Pulses", "Potato"],
+    "tips": "Add farmyard manure and maintain mulching to improve water retention."
+  },
+  {
+    "name": "Alluvial Soil",
+    "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80",
+    "description": "Fertile river-borne soil ideal for cereal and vegetable crops.",
+    "fertility": "High",
+    "drainage": "Good",
+    "organic_matter": "High",
+    "best_for": ["Rice", "Wheat", "Onion"],
+    "tips": "Keep organic amendments balanced and monitor salinity in flood prone zones."
+  },
+  {
+    "name": "Sandy Soil",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80",
+    "description": "Fast draining soil that needs more organic matter and water retention. ",
+    "fertility": "Low",
+    "drainage": "High",
+    "organic_matter": "Low",
+    "best_for": ["Potato", "Onion", "Groundnut"],
+    "tips": "Build soil structure using compost, mulch, and green manure."
+  },
+  {
+    "name": "Clay Soil",
+    "image": "https://images.unsplash.com/photo-1461354464879-6d31bcd3f6e0?auto=format&fit=crop&w=900&q=80",
+    "description": "Dense soil with good nutrient holding ability but poor drainage.",
+    "fertility": "Medium-High",
+    "drainage": "Low",
+    "organic_matter": "Moderate",
+    "best_for": ["Rice", "Cotton"],
+    "tips": "Improve aeration with compost and raised beds where feasible."
+  },
+  {
+    "name": "Laterite Soil",
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+    "description": "Iron-rich soil that is often acidic and low in fertility.",
+    "fertility": "Low",
+    "drainage": "Good",
+    "organic_matter": "Low",
+    "best_for": ["Rice", "Pulses", "Maize"],
+    "tips": "Use organic matter and pH correction strategies to improve productivity."
+  },
+  {
+    "name": "Loamy Soil",
+    "image": "https://images.unsplash.com/photo-1461354464879-6d31bcd3f6e0?auto=format&fit=crop&w=900&q=80",
+    "description": "Balanced soil with good texture, drainage, and nutrient retention.",
+    "fertility": "High",
+    "drainage": "Good",
+    "organic_matter": "High",
+    "best_for": ["Tomato", "Wheat", "Maize"],
+    "tips": "Maintain cover crops and compost to preserve structure."
+  }
+]

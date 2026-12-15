@@ -1,0 +1,29 @@
+{% extends 'layout.html' %}
+{% block title %}Weather Module{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Weather Forecast</h1>
+  <p>Field-wise weather interpretation for organic farming</p>
+</div>
+
+<div class="weather-forecast">
+  {% for day in forecast %}
+  <div class="weather-card large">
+    <img src="{{ day.image }}" alt="{{ day.condition }}">
+    <strong>{{ day.day }}</strong>
+    <span>{{ day.condition }}</span>
+    <b>{{ day.temp }}°C</b>
+    <small>Rain chance: {{ day.rain }}%</small>
+  </div>
+  {% endfor %}
+</div>
+
+<div class="panel-box mt-4">
+  <h3>Farming interpretation</h3>
+  <ul>
+    <li>Rain expected tomorrow: postpone irrigation if soil moisture is already adequate.</li>
+    <li>High humidity: monitor fungal disease activity around crop canopy.</li>
+    <li>Heatwave conditions: consider mulch and early-day irrigation to reduce plant stress.</li>
+  </ul>
+</div>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends 'layout.html' %}
+{% block title %}Compost Guide{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Compost Making Guide</h1>
+  <p>Step-by-step organic compost methods</p>
+</div>
+
+<div class="compost-grid">
+  {% for method in methods %}
+  <div class="panel-box">
+    <h3>{{ method.name }}</h3>
+    <div class="suggestion-row">
+      <span>Time: {{ method.time }}</span>
+      <span>Moisture: {{ method.moisture }}</span>
+    </div>
+    <div class="small-meta"><strong>Materials:</strong> {{ method.materials | join(', ') }}</div>
+    <ol>
+      {% for step in method.steps %}
+      <li>{{ step }}</li>
+      {% endfor %}
+    </ol>
+    <div class="small-meta"><strong>Do’s:</strong> {{ method.dos | join(', ') }}</div>
+    <div class="small-meta"><strong>Don’ts:</strong> {{ method.donts | join(', ') }}</div>
+    <div class="small-meta"><strong>Common mistakes:</strong> {{ method.mistakes | join(', ') }}</div>
+    <p><strong>Finished compost:</strong> {{ method.finished }}</p>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

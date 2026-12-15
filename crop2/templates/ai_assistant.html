@@ -1,0 +1,33 @@
+{% extends 'layout.html' %}
+{% block title %}AI Farming Assistant{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>AI Farming Assistant</h1>
+  <p>Rule-based organic farming guidance from the app knowledge base</p>
+</div>
+
+<div class="row g-4">
+  <div class="col-lg-4">
+    <div class="panel-box">
+      <h3>Ask a question</h3>
+      <form method="POST">
+        <div class="form-group">
+          <textarea name="question" class="form-control" rows="5" placeholder="What fertilizer should I use for tomatoes?">{{ question }}</textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Ask assistant</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="col-lg-8">
+    <div class="panel-box">
+      {% if answer %}
+      <h3>Answer</h3>
+      <p>{{ answer }}</p>
+      {% else %}
+      <p>Ask a question about compost, irrigation, soil, pests, or crop planning.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

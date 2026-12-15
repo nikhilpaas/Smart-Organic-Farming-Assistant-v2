@@ -1,0 +1,110 @@
+{% extends 'layout.html' %}
+{% block title %}Crop Advisor{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Crop Recommendation System</h1>
+  <p>Use field conditions to shortlist suitable crops</p>
+</div>
+
+<div class="row g-4">
+  <div class="col-lg-4">
+    <div class="panel-box">
+      <h3>Field Inputs</h3>
+      <form method="POST">
+        <div class="form-group">
+          <label>Soil type</label>
+          <select name="soil_type" class="form-control">
+            {% for soil in ['Black Soil','Red Soil','Alluvial Soil','Sandy Soil','Clay Soil','Laterite Soil','Loamy Soil'] %}
+            <option value="{{ soil }}">{{ soil }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Soil pH</label>
+          <input type="number" step="0.1" name="ph" value="6.5" class="form-control">
+        </div>
+        <div class="form-group">
+          <label>Temperature (°C)</label>
+          <input type="number" name="temperature" value="28" class="form-control">
+        </div>
+        <div class="form-group">
+          <label>Rainfall (mm)</label>
+          <input type="number" name="rainfall" value="800" class="form-control">
+        </div>
+        <div class="form-group">
+          <label>Water availability</label>
+          <select name="water" class="form-control">
+            <option>Moderate</option>
+            <option>High</option>
+            <option>Low</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Season</label>
+          <select name="season" class="form-control">
+            <option>Kharif</option>
+            <option>Rabi</option>
+            <option>Summer</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Farm size (acres)</label>
+          <input type="number" name="farm_size" value="2" class="form-control">
+        </div>
+        <div class="form-group">
+          <label>Preferred category</label>
+          <select name="category" class="form-control">
+            <option>Vegetable</option>
+            <option>Cereal</option>
+            <option>Pulse</option>
+            <option>Cash crop</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Farming goal</label>
+          <select name="goal" class="form-control">
+            <option>High yield</option>
+            <option>Soil fertility</option>
+            <option>Low input farming</option>
+            <option>Market yield</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Get Recommendations</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="col-lg-8">
+    <div class="panel-box">
+      <h3>Crop Recommendations</h3>
+      {% if recommendations %}
+      <div class="crop-list">
+        {% for crop in recommendations %}
+        <div class="recommendation-card">
+          <img src="{{ crop.image }}" alt="{{ crop.name }}">
+          <div class="recommendation-body">
+            <div class="top-row">
+              <h4>{{ crop.name }}</h4>
+              <span class="score-pill">{{ crop.score }}%</span>
+            </div>
+            <div class="small-meta">
+              <span>Suitable soil: {{ crop.soil }}</span>
+              <span>Season: {{ crop.season }}</span>
+            </div>
+            <p>{{ crop.tips }}</p>
+            <ul>
+              <li>Temperature: {{ crop.temperature_range }}</li>
+              <li>Water requirement: {{ crop.water_requirement }}</li>
+              <li>Growing period: {{ crop.growth_days }} days</li>
+            </ul>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <p>Submit the form to view recommended crops.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

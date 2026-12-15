@@ -1,0 +1,66 @@
+{% extends 'layout.html' %}
+{% block title %}Pest Assistant{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Pest Assistant</h1>
+  <p>Identify common pests and their organic control strategies</p>
+</div>
+
+<div class="row g-4">
+  <div class="col-lg-4">
+    <div class="panel-box">
+      <h3>Select pest</h3>
+      <form method="POST">
+        <div class="form-group">
+          <label>Crop</label>
+          <select name="crop" class="form-control">
+            {% for crop in ['Tomato','Rice','Maize','Potato','Onion','Cotton','Soybean'] %}
+            <option>{{ crop }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Pest</label>
+          <select name="pest" class="form-control">
+            {% for pest in pests %}
+            <option value="{{ pest.name }}">{{ pest.name }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">View Pest Info</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="col-lg-8">
+    <div class="panel-box">
+      {% if selected %}
+      <h3>{{ selected.name }}</h3>
+      <img src="{{ selected.image }}" alt="{{ selected.name }}" class="pest-image">
+      <p><strong>Identification:</strong> {{ selected.characteristics }}</p>
+      <p><strong>Crops affected:</strong> {{ selected.crops | join(', ') }}</p>
+      <p><strong>Symptoms:</strong> {{ selected.symptoms | join(', ') }}</p>
+      <p><strong>Severity:</strong> {{ selected.severity }}</p>
+      <div class="recommendation-box">
+        <h4>Organic control methods</h4>
+        <ul>
+          {% for item in selected.organic_controls %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="recommendation-box">
+        <h4>Prevention</h4>
+        <ul>
+          {% for item in selected.prevention %}
+          <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% else %}
+      <p>Select a pest to review identification details and organic control guidance.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

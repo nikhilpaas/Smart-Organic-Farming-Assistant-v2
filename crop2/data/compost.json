@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Traditional Compost",
+    "materials": ["Farm waste", "Dry leaves", "Cow dung", "Water"],
+    "steps": ["Collect organic waste", "Create dry and wet layers", "Maintain moisture", "Turn the pile weekly", "Allow decomposition", "Use mature compost"],
+    "time": "6-8 weeks",
+    "moisture": "Moist like a wrung sponge",
+    "dos": ["Mix green and brown materials", "Turn the pile", "Keep it shaded"],
+    "donts": ["Avoid meat, oily waste, and diseased plants", "Do not keep it too dry"],
+    "mistakes": ["Too much wet material causes odor", "Poor aeration slows decomposition"],
+    "finished": "Dark brown, crumbly, earthy-smelling compost."
+  },
+  {
+    "name": "Vermicompost",
+    "materials": ["Organic waste", "Earthworms", "Bin with drainage"],
+    "steps": ["Prepare bedding", "Add worm feed", "Keep temperature stable", "Harvest castings"],
+    "time": "4-6 weeks",
+    "moisture": "Moderate, not soggy",
+    "dos": ["Use shredded bedding", "Keep worm bin shaded", "Feed in small batches"],
+    "donts": ["Avoid too much citrus or meat", "Never overheat the bin"],
+    "mistakes": ["Excess moisture can stress worms", "Direct sun can kill the colony"],
+    "finished": "Fine castings with a rich earthy smell."
+  },
+  {
+    "name": "Leaf Compost",
+    "materials": ["Dry leaves", "Cow dung slurry", "Twigs"],
+    "steps": ["Collect leaves", "Chop them into smaller bits", "Layer with slurry", "Turn occasionally", "Wait until crumbly"],
+    "time": "8-12 weeks",
+    "moisture": "Moderate",
+    "dos": ["Add nitrogen-rich material", "Mix well for airflow"],
+    "donts": ["Avoid compacting the heap"],
+    "mistakes": ["Large leaf lumps decompose slowly"],
+    "finished": "Dark, loose material rich in organic carbon."
+  },
+  {
+    "name": "Kitchen Waste Compost",
+    "materials": ["Fruit peels", "Vegetable scraps", "Dry powder", "Browns"],
+    "steps": ["Collect kitchen waste", "Mix with dry carbon material", "Maintain aeration", "Cover to reduce pests"],
+    "time": "4-8 weeks",
+    "moisture": "Balanced, not dripping",
+    "dos": ["Add dry material after wet scraps", "Turn occasionally"],
+    "donts": ["Avoid meat, fish, oily waste", "Do not leave in a sealed container"],
+    "mistakes": ["Too much moisture causes odor", "Mixing all at once can compact the pile"],
+    "finished": "Stable compost with fine texture and little odor."
+  }
+]

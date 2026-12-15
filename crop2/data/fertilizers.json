@@ -1,0 +1,67 @@
+[
+  {
+    "crop": "Tomato",
+    "growth_stage": "Vegetative",
+    "soil_type": "Loamy Soil",
+    "condition": "Low nitrogen",
+    "fertilizer": "Compost",
+    "purpose": "Promotes leafy growth and overall vigor.",
+    "benefits": ["Improves soil texture", "Feeds microbial life", "Supports strong growth"],
+    "application": "Apply 2-3 kg per square meter before transplanting and as a side dressing during early growth.",
+    "when_to_apply": "Before sowing and at early vegetative stage",
+    "method": "Mix into topsoil or apply as a side dressing",
+    "precautions": "Do not apply in waterlogged conditions."
+  },
+  {
+    "crop": "Rice",
+    "growth_stage": "Tillering",
+    "soil_type": "Clay Soil",
+    "condition": "Low potassium",
+    "fertilizer": "Vermicompost",
+    "purpose": "Supports grain filling and strengthens root health.",
+    "benefits": ["Improves nutrient availability", "Boosts microbial activity", "Helps water holding"],
+    "application": "Apply a measured top dressing during tillering and stem elongation.",
+    "when_to_apply": "Tillering and vegetative phases",
+    "method": "Broadcast or band placement around root zone",
+    "precautions": "Use well-decomposed material."
+  },
+  {
+    "crop": "Maize",
+    "growth_stage": "Flowering",
+    "soil_type": "Black Soil",
+    "condition": "Low organic matter",
+    "fertilizer": "Farmyard manure",
+    "purpose": "Improves structure and nutrient buffering.",
+    "benefits": ["Enhances aeration", "Improves moisture retention", "increases soil life"],
+    "application": "Apply before planting or as top dressing around the root zone.",
+    "when_to_apply": "Before sowing or at early flowering",
+    "method": "Incorporate into soil lightly",
+    "precautions": "Avoid fresh manure close to seedlings." 
+  },
+  {
+    "crop": "Potato",
+    "growth_stage": "Tuber initiation",
+    "soil_type": "Loamy Soil",
+    "condition": "Low phosphorus",
+    "fertilizer": "Bone meal",
+    "purpose": "Supports root formation and tuber development.",
+    "benefits": ["Encourages root growth", "Improves tuber development", "Supports flowering"],
+    "application": "Apply before planting and lightly mix into the root bed.",
+    "when_to_apply": "Before planting",
+    "method": "Band application into planting rows",
+    "precautions": "Use only on well-processed, non-contaminated organic sources."
+  },
+  {
+    "crop": "Soybean",
+    "growth_stage": "Early growth",
+    "soil_type": "Red Soil",
+    "condition": "Low nitrogen",
+    "fertilizer": "Green manure",
+    "purpose": "Adds nitrogen naturally and improves soil coverage.",
+    "benefits": ["Fixes nitrogen", "Suppresses weeds", "Adds organic matter"],
+    "application": "Grow as a cover crop before or after main crop cycle.",
+    "when_to_apply": "Before the crop cycle or in rotation",
+    "method": "Incorporate while green and tender",
+    "precautions": "Terminate before seed set if needed to prevent competition."
+  }
+]

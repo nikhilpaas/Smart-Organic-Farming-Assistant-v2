@@ -1,0 +1,10 @@
+smart organic farming application
+with 
+crop recommendation 
+steps to make organic compost making & fertilizer recommender
+pest assistant 
+weather forecast
+
+also include different types of crop images 
+weather images 
+different types of soil images 

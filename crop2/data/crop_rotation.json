@@ -1,0 +1,23 @@
+[
+  {
+    "current_crop": "Tomato",
+    "farm_type": "Vegetable farm",
+    "soil_type": "Black Soil",
+    "rotation": ["Tomato", "Soybean", "Wheat"],
+    "why_it_helps": ["Improves soil fertility", "Breaks pest cycles", "Balances nutrient demand"]
+  },
+  {
+    "current_crop": "Rice",
+    "farm_type": "Cereal farm",
+    "soil_type": "Alluvial Soil",
+    "rotation": ["Rice", "Pulses", "Maize"],
+    "why_it_helps": ["Improves soil structure", "Reduces disease pressure", "Supports nitrogen balance"]
+  },
+  {
+    "current_crop": "Maize",
+    "farm_type": "Mixed farm",
+    "soil_type": "Loamy Soil",
+    "rotation": ["Maize", "Soybean", "Onion"],
+    "why_it_helps": ["Improves nutrient cycling", "Reduces pests", "Improves organic matter"]
+  }
+]

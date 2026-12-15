@@ -1,0 +1,32 @@
+[
+  {
+    "category": "Organic farming basics",
+    "title": "Healthy soil is the foundation",
+    "content": "Organic farming starts with soil health, compost, and balanced nutrient cycling. Building soil life improves crop resilience over time.",
+    "image": "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "category": "Composting",
+    "title": "Maintaining a good compost pile",
+    "content": "Layer green and brown materials, keep the heap moist, and turn it regularly to prevent odors and speed decomposition.",
+    "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "category": "Soil management",
+    "title": "Mulching helps moisture retention",
+    "content": "Mulch reduces evaporation, suppresses weeds, and encourages a more stable root zone during dry periods.",
+    "image": "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "category": "Natural pest management",
+    "title": "Monitor before spraying",
+    "content": "Early scouting helps farmers decide if a pest issue is severe enough to trigger safe organic controls.",
+    "image": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "category": "Crop rotation",
+    "title": "Rotate to reduce pressure",
+    "content": "Rotating legume, cereal, and root crops helps break pest cycles and balance nutrient demand in the field.",
+    "image": "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=900&q=80"
+  }
+]

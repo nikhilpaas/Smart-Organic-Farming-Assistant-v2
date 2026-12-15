@@ -1,0 +1,50 @@
+{% extends 'layout.html' %}
+{% block title %}Fertilizer Recommender{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Organic Fertilizer Recommender</h1>
+  <p>Educational recommendations based on crop and soil condition</p>
+</div>
+
+<div class="row g-4">
+  <div class="col-lg-4">
+    <div class="panel-box">
+      <h3>Inputs</h3>
+      <form method="POST">
+        <div class="form-group"><label>Crop</label><select name="crop" class="form-control">{% for crop in crops %}<option>{{ crop.name }}</option>{% endfor %}</select></div>
+        <div class="form-group"><label>Growth stage</label><input type="text" name="growth_stage" value="Vegetative" class="form-control"></div>
+        <div class="form-group"><label>Soil type</label><select name="soil_type" class="form-control"><option>Loamy Soil</option><option>Black Soil</option><option>Red Soil</option><option>Clay Soil</option><option>Sandy Soil</option></select></div>
+        <div class="form-group"><label>Soil condition</label><input type="text" name="soil_condition" value="Low nitrogen" class="form-control"></div>
+        <div class="form-group"><label>Farm size (acres)</label><input type="number" name="farm_size" value="1" class="form-control"></div>
+        <div class="form-group"><label>Nutrient deficiency</label><input type="text" name="deficiency" value="Nitrogen" class="form-control"></div>
+        <button type="submit" class="btn btn-primary w-100">Recommend Inputs</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="col-lg-8">
+    <div class="panel-box">
+      <h3>Suggested organic inputs</h3>
+      {% if recommendations %}
+      {% for item in recommendations %}
+      <div class="recommendation-card">
+        <div class="recommendation-body">
+          <div class="top-row">
+            <h4>{{ item.fertilizer }}</h4>
+            <span class="score-pill">{{ item.when_to_apply }}</span>
+          </div>
+          <p><strong>Purpose:</strong> {{ item.purpose }}</p>
+          <p><strong>Benefits:</strong> {{ item.benefits | join(', ') }}</p>
+          <p><strong>Application:</strong> {{ item.application }}</p>
+          <p><strong>Method:</strong> {{ item.method }}</p>
+          <p><strong>Precautions:</strong> {{ item.precautions }}</p>
+        </div>
+      </div>
+      {% endfor %}
+      {% else %}
+      <p>Submit crop conditions to receive fertilizer recommendations.</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

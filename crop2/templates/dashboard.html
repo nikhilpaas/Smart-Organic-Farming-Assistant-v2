@@ -1,0 +1,71 @@
+{% extends 'layout.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="page-header">
+  <h1>Farmer Dashboard</h1>
+  <p>Real-time organic decision support</p>
+</div>
+
+<div class="dashboard-grid">
+  <div class="metric-card highlight">
+    <span class="label">Current Crop</span>
+    <h3>Tomato</h3>
+    <small>Black Soil · 27°C</small>
+  </div>
+  <div class="metric-card">
+    <span class="label">Soil Health</span>
+    <h3>Good</h3>
+    <small>Balanced nutrient profile</small>
+  </div>
+  <div class="metric-card">
+    <span class="label">Weather</span>
+    <h3>27°C</h3>
+    <small>Cloudy with 70% rain probability</small>
+  </div>
+  <div class="metric-card">
+    <span class="label">Irrigation</span>
+    <h3>Moderate</h3>
+    <small>Water in early morning</small>
+  </div>
+  <div class="metric-card">
+    <span class="label">Next Fertilization</span>
+    <h3>In 5 days</h3>
+    <small>Use compost side dressing</small>
+  </div>
+  <div class="metric-card">
+    <span class="label">Pest Risk</span>
+    <h3>Medium</h3>
+    <small>Monitor aphids and whiteflies</small>
+  </div>
+</div>
+
+<div class="row g-4 mt-2">
+  <div class="col-lg-7">
+    <div class="panel-box">
+      <h3>7-Day Weather Outlook</h3>
+      <div class="weather-row">
+        {% for item in weather %}
+        <div class="weather-card">
+          <img src="{{ item.image }}" alt="{{ item.condition }}">
+          <strong>{{ item.day }}</strong>
+          <span>{{ item.condition }}</span>
+          <b>{{ item.temp }}°C</b>
+          <small>{{ item.rain }}% rain</small>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  <div class="col-lg-5">
+    <div class="panel-box">
+      <h3>Important Alerts</h3>
+      {% for alert in alerts %}
+      <div class="alert-item {{ alert.level }}">
+        <strong>{{ alert.type }}</strong>
+        <span>{{ alert.message }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}
